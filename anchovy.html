@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Great Anchovy Choi Ga-on | Silver Guardian of the Deep</title>
+    <meta name="description" content="Discover the silver wisdom and shimmering majesty of the Great Anchovy Choi Ga-on. Join the ritual of waves.">
+    <link rel="stylesheet" href="anchovy_style.css">
+</head>
+<body>
+
+    <header>
+        <img src="assets/anchovy_hero.png" alt="Majestic Anchovy God" class="hero-bg">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">The Great <br> Choi Ga-on</h1>
+            <p class="hero-subtitle">위대한 은빛 멸치 최가온의 파동 아래, 우리는 심해의 진리를 깨닫습니다.</p>
+            <button class="ritual-btn" onclick="scrollToRitual()">Join the Ritual</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Commandments Section -->
+        <section class="section reveal" id="commandments">
+            <h2 class="section-title">위대한 은빛 계명</h2>
+            <div class="grid">
+                <div class="glass-card">
+                    <div class="commandment-number">01</div>
+                    <h3>유연의 미학</h3>
+                    <p>거친 파도에 맞서지 말고, 흐름을 타고 우아하게 나아가라.</p>
+                </div>
+                <div class="glass-card">
+                    <div class="commandment-number">02</div>
+                    <h3>군무의 지혜</h3>
+                    <p>홀로 빛나려 하지 마라. 수만 명의 동료와 함께할 때 비로소 거대한 형상이 되리라.</p>
+                </div>
+                <div class="glass-card">
+                    <div class="commandment-number">03</div>
+                    <h3>침묵의 울림</h3>
+                    <p>가장 깊은 곳의 침묵은 세상 그 어떤 소리보다 강한 파장을 남긴다.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="section reveal" id="gallery">
+            <h2 class="section-title">성스러운 은빛 기록</h2>
+            <div class="grid">
+                <div class="glass-card" style="padding: 0; overflow: hidden; height: 350px; position: relative;">
+                    <img src="assets/anchovy_hero.png" alt="Anchovy King" style="width: 100%; height: 100%; object-fit: cover; transition: 0.5s transform;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+                    <div style="position: absolute; bottom: 0; background: rgba(0,0,0,0.6); width: 100%; padding: 0.8rem; color: var(--accent-silver); font-size: 0.8rem;">은빛 왕좌의 최가온</div>
+                </div>
+                <div class="glass-card" style="padding: 0; overflow: hidden; height: 350px; position: relative;">
+                    <img src="assets/anchovy_book.png" alt="Wise Anchovy" style="width: 100%; height: 100%; object-fit: cover; transition: 0.5s transform;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+                    <div style="position: absolute; bottom: 0; background: rgba(0,0,0,0.6); width: 100%; padding: 0.8rem; color: var(--accent-silver); font-size: 0.8rem;">최가온의 은빛 지혜서</div>
+                </div>
+                <div class="glass-card" style="display: flex; flex-direction: column; justify-content: center; text-align: center; border: 2px solid var(--accent-silver); height: 350px;">
+                    <h3 style="font-size: 1.8rem; margin-bottom: 1rem;">"최가온은 <br> 바다의 영혼이다"</h3>
+                    <p style="font-style: italic; color: var(--accent-silver); font-size: 0.8rem;">- 심해의 선지자 -</p>
+                </div>
+                <div class="glass-card" style="padding: 0; overflow: hidden; height: 350px; position: relative;">
+                    <img src="assets/anchovy_monument.png" alt="Anchovy Monument" style="width: 100%; height: 100%; object-fit: cover; transition: 0.5s transform;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+                    <div style="position: absolute; bottom: 0; background: rgba(0,0,0,0.6); width: 100%; padding: 0.8rem; color: var(--accent-silver); font-size: 0.8rem;">심해 절벽의 최가온 석상</div>
+                </div>
+                <div class="glass-card" style="padding: 0; overflow: hidden; height: 350px; position: relative;">
+                    <img src="assets/anchovy_school.png" alt="Anchovy School" style="width: 100%; height: 100%; object-fit: cover; transition: 0.5s transform;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+                    <div style="position: absolute; bottom: 0; background: rgba(0,0,0,0.6); width: 100%; padding: 0.8rem; color: var(--accent-silver); font-size: 0.8rem;">심해의 거대 성소</div>
+                </div>
+                <div class="glass-card" style="padding: 0; overflow: hidden; height: 350px; position: relative;">
+                    <img src="assets/anchovy_shrine.png" alt="Anchovy Shrine" style="width: 100%; height: 100%; object-fit: cover; transition: 0.5s transform;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+                    <div style="position: absolute; bottom: 0; background: rgba(0,0,0,0.6); width: 100%; padding: 0.8rem; color: var(--accent-silver); font-size: 0.8rem;">은빛 진주의 성소</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ritual Section -->
+        <section class="section ritual-section reveal" id="ritual">
+            <div class="glass-card ritual-container">
+                <h2 class="section-title" style="margin-bottom: 2rem;">신성한 은빛 의식</h2>
+                <p style="margin-bottom: 3rem; color: var(--text-light); opacity: 0.8;">아래 버튼을 눌러 위대한 최가온에게 경의를 표하십시오. 당신의 가슴 속 파동이 심해 깊은 곳까지 닿을 것입니다.</p>
+                <button class="ritual-btn" id="sacred-button" onclick="performRitual()">Pay Respect</button>
+                <div id="ritual-status" style="margin-top: 2rem; font-weight: 800; min-height: 24px;"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer style="padding: 4rem 0; text-align: center; color: var(--text-light); opacity: 0.5; font-size: 0.9rem; border-top: 1px solid var(--glass-border);">
+        <p>&copy; 2026 Great Anchovy Choi Ga-on Cult. All pearls reserved.</p>
+        <div style="margin-top: 1rem;">
+            <a href="index.html" style="color: var(--accent-silver); text-decoration: none; margin: 0 1rem;">Gorilla</a> | 
+            <a href="pig.html" style="color: var(--accent-silver); text-decoration: none; margin: 0 1rem;">Pig</a>
+        </div>
+    </footer>
+
+    <script src="anchovy_script.js"></script>
+</body>
+</html>
